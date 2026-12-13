@@ -7,9 +7,7 @@ A machine learning web app that checks a news headline or paragraph and tells yo
 
 ## Screenshots
 
-| Home page | Real news result | Fake news result |
-|---|---|---|
-| ![Home](screenshots/home.png) | ![Real](screenshots/real-result.png) | ![Fake](screenshots/fake-result.png) |
+| ![Home](home.png) | ![Real](real-result.png) | ![Fake](fake-result.png) |
 
 ## Features
 
